@@ -1,3 +1,12 @@
-this is a protfolio
-written with flutter framework
+# My Project
+
+Portfolio written with flutter framework
+
+## Features
+
+- Dynamic
+- No Backend
+- Join it with backend, how you want
+
+## Screenshots
 ![How this project looks](./hosted_screenshot.png)
